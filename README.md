@@ -1,19 +1,41 @@
-# Esther Edehomon Portfolio
+# Esther Edehomon · Marketing & Content Portfolio
 
-Open `index.html` in a browser to view the site. It is one scrolling page.
+**Live site: [esther-edehomon.github.io](https://esther-edehomon.github.io)**
 
-- `img/design/` flyers and campaign graphics (`-t` files are thumbnails)
-- `img/content/` TikTok and Instagram stills
-- `img/bag/`, `img/tools/` the "What's in my bag" items and tool logos
-- `img/resume.jpg` the resume shown by the Resume button (phone number removed)
-- `img/cursor.png`, `img/cursor@2x.png` the silver arrow cursor
-- `videos/` the phone videos for Content & brands (temu, ulta, chopshop: mp4 plus a .jpg cover each). They never autoplay: click a phone to play, click again to stop, and starting one stops the others. To swap a video, replace the file with the same name.
-- `fonts/` Newsreader (headings) and Schibsted Grotesk (text), stored locally so the site needs no font service
+[![Esther Edehomon portfolio](thumb.jpg)](https://esther-edehomon.github.io)
 
-Critique findings F1 to F7 are fixed:
-F1 duplicate NAPA project removed (CSV generator folded into the NAPA case study),
-F2 label above the cover headline removed (name is now the headline),
-F3 spinning ring removed, F4 Experience is a list that opens in place,
-F5 desktop uses text links (full-screen menu on phones),
-F6 bag hint stays visible and changes to "Tap to pack it up" when open,
-F7 text selection and scrollbar use the site colors.
+I'm a Computer Information Systems student at Georgia State University's Robinson College of Business (AI & Analytics concentration, Marketing minor), graduating May 2027. This site brings together my marketing campaigns, content, brand partnerships and graphic design in one place.
+
+## What's on the site
+
+- **About:** who I am and what I'm looking for
+- **What's in my bag:** an interactive bag that opens to show my skills and the tools I work in
+- **Working experience:** my roles, each opening in place to show what I did
+- **Projects:** case studies covering the challenge, what I did and the results
+- **Graphic design:** a filterable gallery of my flyers and campaign graphics
+- **Content & brands:** my TikTok and Instagram, playable videos, and the brands I've worked with
+- **Contact:** how to reach me, plus my resume
+
+## How it's built
+
+Plain **HTML, CSS and JavaScript**, with no website builder, framework or template. Hosted free on **GitHub Pages**.
+
+- One scrolling page with a sticky menu that highlights the section you're reading, and a full-screen menu on phones
+- Responsive layout that works from phone to desktop
+- Click-to-play videos: nothing autoplays, and starting one video stops the others
+- Flyer gallery with category filters and a full-size viewer (arrow keys to browse, Esc to close)
+- Keyboard-friendly controls, and reduced motion for visitors who turn off animations
+- Fonts (Newsreader and Schibsted Grotesk) stored in the project, so the site loads without outside services
+
+## Folders
+
+| Folder | What's inside |
+| --- | --- |
+| `index.html` | The whole site: layout, styles and scripts |
+| `img/` | Photos, flyers, tool logos, the bag illustrations and my resume |
+| `videos/` | The phone videos and their cover images |
+| `fonts/` | The site's typefaces |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/esther-edehomon-8b5624282/) · or use the contact section on the [live site](https://esther-edehomon.github.io)
